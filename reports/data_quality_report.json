@@ -1,0 +1,218 @@
+{
+  "generated_at_utc": "2026-12-25T13:01:32.339917+00:00",
+  "cleaning_metrics": {
+    "raw_count": 4543,
+    "clean_count": 4395,
+    "exact_duplicates_removed": 0,
+    "fuzzy_duplicates_removed": 144,
+    "duplicates_removed": 144,
+    "invalid_removed": 4,
+    "salary_disclosed_count": 13,
+    "salary_disclosure_rate_pct": 0.3,
+    "unique_companies": 2046,
+    "unique_cities": 784,
+    "states_covered": 16,
+    "duration_seconds": 6.276,
+    "benchmark_pandas_vs_polars": {
+      "pandas_ms": 6.556,
+      "polars_ms": 2.01,
+      "speedup": 3.26
+    }
+  },
+  "validation_checks": {
+    "duplicate_job_ids": 0,
+    "negative_salaries": 0,
+    "salary_min_gt_max": 0,
+    "invalid_coords_outside_de": 0,
+    "contains_sample_rows": false
+  },
+  "column_missingness": [
+    {
+      "column": "visa_sponsorship",
+      "missing_or_unknown": 4386,
+      "pct": 99.8
+    },
+    {
+      "column": "salary_min",
+      "missing_or_unknown": 4382,
+      "pct": 99.7
+    },
+    {
+      "column": "salary_max",
+      "missing_or_unknown": 4382,
+      "pct": 99.7
+    },
+    {
+      "column": "salary_average",
+      "missing_or_unknown": 4382,
+      "pct": 99.7
+    },
+    {
+      "column": "salary_period",
+      "missing_or_unknown": 4382,
+      "pct": 99.7
+    },
+    {
+      "column": "required_experience_years",
+      "missing_or_unknown": 4267,
+      "pct": 97.09
+    },
+    {
+      "column": "german_language_requirement",
+      "missing_or_unknown": 4250,
+      "pct": 96.7
+    },
+    {
+      "column": "english_language_requirement",
+      "missing_or_unknown": 4240,
+      "pct": 96.47
+    },
+    {
+      "column": "industry",
+      "missing_or_unknown": 4206,
+      "pct": 95.7
+    },
+    {
+      "column": "programming_languages",
+      "missing_or_unknown": 3852,
+      "pct": 87.65
+    },
+    {
+      "column": "education_level",
+      "missing_or_unknown": 3511,
+      "pct": 79.89
+    },
+    {
+      "column": "required_skills",
+      "missing_or_unknown": 3485,
+      "pct": 79.29
+    },
+    {
+      "column": "remote_work_type",
+      "missing_or_unknown": 3335,
+      "pct": 75.88
+    },
+    {
+      "column": "experience_level",
+      "missing_or_unknown": 2762,
+      "pct": 62.84
+    },
+    {
+      "column": "employment_type",
+      "missing_or_unknown": 480,
+      "pct": 10.92
+    },
+    {
+      "column": "latitude",
+      "missing_or_unknown": 330,
+      "pct": 7.51
+    },
+    {
+      "column": "longitude",
+      "missing_or_unknown": 330,
+      "pct": 7.51
+    },
+    {
+      "column": "federal_state",
+      "missing_or_unknown": 309,
+      "pct": 7.03
+    },
+    {
+      "column": "city",
+      "missing_or_unknown": 93,
+      "pct": 2.12
+    },
+    {
+      "column": "company_name",
+      "missing_or_unknown": 1,
+      "pct": 0.02
+    },
+    {
+      "column": "job_id",
+      "missing_or_unknown": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "job_title",
+      "missing_or_unknown": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "normalized_role",
+      "missing_or_unknown": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "country",
+      "missing_or_unknown": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "salary_currency",
+      "missing_or_unknown": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "salary_disclosed",
+      "missing_or_unknown": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "job_description",
+      "missing_or_unknown": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "job_posting_date",
+      "missing_or_unknown": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "collection_date",
+      "missing_or_unknown": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "job_url",
+      "missing_or_unknown": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "data_source",
+      "missing_or_unknown": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "is_sample_data",
+      "missing_or_unknown": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "explicit_english_friendly",
+      "missing_or_unknown": 0,
+      "pct": 0.0
+    }
+  ],
+  "source_breakdown": {
+    "Bundesagentur für Arbeit": 4204,
+    "Arbeitnow": 191
+  },
+  "states_present": [
+    "Baden-Württemberg",
+    "Bavaria",
+    "Berlin",
+    "Brandenburg",
+    "Bremen",
+    "Hamburg",
+    "Hesse",
+    "Lower Saxony",
+    "Mecklenburg-Western Pomerania",
+    "North Rhine-Westphalia",
+    "Rhineland-Palatinate",
+    "Saarland",
+    "Saxony",
+    "Saxony-Anhalt",
+    "Schleswig-Holstein",
+    "Thuringia"
+  ]
+}

@@ -1,0 +1,48 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Secrets
+.env
+.env.local
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Generated datasets & local databases
+data/raw/*.json
+data/raw/*.csv
+data/raw/*.parquet
+data/processed/*.csv
+data/processed/*.parquet
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Logs & caches
+logs/*.log
+logs/*.json
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.pbix.bak
+~$*
+*.tmp
+
