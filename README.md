@@ -172,6 +172,12 @@ german-job-market-analytics/
 - Add a strict German-only city/country check to filter out rare DACH spillover listings (e.g., Bern).
 - Publish the built Power BI Desktop dashboard screenshots to `screenshots/`.
 
+## Author
+
+**Manthan Beladiya**  
+- GitHub: [@Manthan2468](https://github.com/Manthan2468)
+- Email: manthanbeladiya2468@gmail.com
+
 ## License & Attribution
 
 MIT License — see [`LICENSE`](LICENSE). Live job links preserve attribution to **Bundesagentur für Arbeit** and **Arbeitnow** as required by their public API terms.
