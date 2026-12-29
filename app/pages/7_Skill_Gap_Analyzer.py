@@ -37,7 +37,8 @@ all_skills = sorted(SKILL_TAXONOMY.keys())
 
 col_r, col_s, col_k = st.columns([1.4, 2.2, 0.8])
 with col_r:
-    target_role = st.selectbox("Target job role", roles, index=0)
+    default_role_idx = roles.index("Data Analyst") if "Data Analyst" in roles else 0
+    target_role = st.selectbox("Target job role", roles, index=default_role_idx)
 with col_s:
     user_skills = st.multiselect(
         "Your current technical skills",

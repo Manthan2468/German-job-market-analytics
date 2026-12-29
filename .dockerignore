@@ -1,0 +1,43 @@
+# Git & CI
+.git
+.gitignore
+.github
+
+# Python environments & caches
+.venv
+venv
+env
+__pycache__
+*.py[cod]
+*$py.class
+.pytest_cache
+.coverage
+htmlcov
+.mypy_cache
+.ruff_cache
+.ipynb_checkpoints
+
+# Secrets (never bake into an image)
+.env
+.env.local
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Local runtime artifacts & large raw dumps
+logs/*.log
+logs/*.json
+data/raw/*
+data/processed/*
+data/*.sqlite
+data/*.sqlite3
+# Keep only the preloaded SQLite snapshot (german_jobs.db, ~5 MB) so standalone containers show data immediately
+!data/german_jobs.db
+
+# Docs/IDE/OS not needed at runtime
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp

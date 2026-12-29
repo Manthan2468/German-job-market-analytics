@@ -32,12 +32,14 @@ if demand.empty:
 
 col1, col2 = st.columns([1.4, 1])
 with col1:
+    ordered_skills = demand.sort_values("job_count", ascending=False)["skill_name"].tolist()
     fig = px.bar(
         demand.sort_values("job_count", ascending=True),
         x="job_count",
         y="skill_name",
         color="skill_category",
         orientation="h",
+        category_orders={"skill_name": ordered_skills},
         hover_data=["pct_of_jobs", "median_salary"],
         title=f"Top {len(demand)} Mentioned Technical Skills",
         template=tpl,

@@ -19,9 +19,10 @@ from src.database import get_engine, init_schema  # noqa: E402
 
 
 def apply_theme(dark_mode: bool) -> None:
-    """Inject clean, restrained Light or Dark CSS without looking overly templated."""
+    """Inject clean Light or Dark CSS aligned with Streamlit's base theme."""
     if dark_mode:
         bg = "#0f172a"
+        sidebar_bg = "#1e293b"
         card_bg = "#1e293b"
         text_color = "#f1f5f9"
         muted = "#94a3b8"
@@ -29,6 +30,7 @@ def apply_theme(dark_mode: bool) -> None:
         accent = "#38bdf8"
     else:
         bg = "#f8fafc"
+        sidebar_bg = "#ffffff"
         card_bg = "#ffffff"
         text_color = "#0f172a"
         muted = "#475569"
@@ -41,6 +43,10 @@ def apply_theme(dark_mode: bool) -> None:
         .stApp {{
             background-color: {bg};
             color: {text_color};
+        }}
+        [data-testid="stSidebar"] {{
+            background-color: {sidebar_bg};
+            border-right: 1px solid {border};
         }}
         .kpi-card {{
             background-color: {card_bg};
